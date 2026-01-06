@@ -1,0 +1,27 @@
+[
+  {
+    "id": "1",
+    "name": "Alice Johnson",
+    "subjects": ["Mathematics", "Physics", "Computer Science"]
+  },
+  {
+    "id": "2",
+    "name": "Bob Smith",
+    "subjects": ["Mathematics", "Chemistry", "Biology"]
+  },
+  {
+    "id": "3",
+    "name": "Charlie Brown",
+    "subjects": ["Computer Science", "Data Structures", "Algorithms"]
+  },
+  {
+    "id": "4",
+    "name": "Diana Prince",
+    "subjects": ["Physics", "Chemistry", "Engineering"]
+  },
+  {
+    "id": "5",
+    "name": "Eve Wilson",
+    "subjects": ["Biology", "Chemistry", "Environmental Science"]
+  }
+]
